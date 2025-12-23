@@ -27,3 +27,4 @@ You:
 ```
 - To exit the conversation, enter `exit`.
 - To see history chat, enter `\log`.
+- Note: **Ensure your `HF_TOKEN` is available**. Remember to create a `.env` file in the root and provide your `HF_TOKEN` here.
