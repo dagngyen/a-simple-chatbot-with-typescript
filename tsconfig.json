@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "es2016",
+    "module": "commonjs",        /* QUAN TRỌNG: Giúp chạy mượt trên Node */
+    "moduleResolution": "node",  /* QUAN TRỌNG: Giúp tìm thấy file import */
+    "rootDir": "./src",          /* Code của bạn nằm trong folder src */
+    "outDir": "./dist",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
